@@ -1,7 +1,7 @@
 {
   "name": "plataforma-eventos-preentrega6",
   "version": "1.0.0",
-  "description": "Autenticacion con Passport.js, JWT y cookies HTTP Only - Plataforma de Eventos (Pre-entrega 5)",
+  "description": "Pre-entrega 6: CRUD de eventos, validaciones de negocio, permisos por rol, filtros, paginacion y arquitectura DAO/Repository",
   "main": "src/server.js",
   "type": "module",
   "scripts": {

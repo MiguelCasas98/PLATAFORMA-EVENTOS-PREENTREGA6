@@ -116,13 +116,13 @@ README.md
 Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/MiguelCasas98/PLATAFORMA-EVENTOS-PREENTREGA6.git
 ```
 
 Ingresar a la carpeta del proyecto:
 
 ```bash
-cd NOMBRE_DEL_PROYECTO
+cd PLATAFORMA-EVENTOS-PREENTREGA6
 ```
 
 Instalar las dependencias:
