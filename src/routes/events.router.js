@@ -10,24 +10,24 @@ router.get("/", (req, res) => EventsController.getAll(req, res));
 router.get("/:id", (req, res) => EventsController.getById(req, res));
 
 router.post(
-    "/",
-    auth,
-    authorize("organizer", "admin"),
-    (req, res) => EventsController.create(req, res)
+  "/",
+  auth,
+  authorize("organizer", "admin"),
+  (req, res) => EventsController.create(req, res)
 );
 
 router.put(
-    "/:id",
-    auth,
-    authorize("organizer", "admin"),
-    (req, res) => EventsController.update(req, res)
+  "/:id",
+  auth,
+  authorize("organizer", "admin"),
+  (req, res) => EventsController.update(req, res)
 );
 
 router.patch(
-    "/:id/status",
-    auth,
-    authorize("organizer", "admin"),
-    (req, res) => EventsController.updateStatus(req, res)
+  "/:id/status",
+  auth,
+  authorize("organizer", "admin"),
+  (req, res) => EventsController.updateStatus(req, res)
 );
 
 export default router;
